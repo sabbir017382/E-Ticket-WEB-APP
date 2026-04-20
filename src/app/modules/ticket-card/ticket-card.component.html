@@ -1,0 +1,87 @@
+<div class="container mt-4" *ngIf="ticketCard">
+  <div class="table-responsive">
+    <table class="table">
+      <tbody>
+        <tr>
+          <td class="p-0 border-0">
+            <div class="card shadow-sm mb-3">
+              <div class="card-body">
+                <div class="col-md-8">
+                  <h5 class="mb-2 text-primary">
+                    {{ ticketCard.id }}. {{ ticketCard.fullName }}
+                  </h5>
+
+                  <p class="mb-1">
+                    <strong>Phone:</strong> {{ ticketCard.phone }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Email:</strong> {{ ticketCard.email }}
+                  </p>
+                  <p class="mb-1" *ngIf="ticketCard.gender">
+                    <strong>Gender:</strong> {{ ticketCard.gender }}
+                  </p>
+                  <p class="mb-1" *ngIf="ticketCard.nid">
+                    <strong>NID:</strong> {{ ticketCard.nid }}
+                  </p>
+
+                  <p class="mb-1">
+                    <strong>Route:</strong> {{ ticketCard.from }} →
+                    {{ ticketCard.to }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Journey Date:</strong> {{ ticketCard.journeyDate }}
+                  </p>
+                  <p class="mb-1" *ngIf="ticketCard.returnDate">
+                    <strong>Return Date:</strong> {{ ticketCard.returnDate }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Bus Type:</strong> {{ ticketCard.busType }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Total Seats:</strong> {{ ticketCard.seats }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Seat:</strong> {{ ticketCard.seatNumber }} ({{
+                      ticketCard.seatType
+                    }})
+                  </p>
+                  <p class="mb-1">
+                    <strong>Bus:</strong> {{ ticketCard.busName }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Time:</strong> {{ ticketCard.departureTime }} →
+                    {{ ticketCard.arrivalTime }}
+                  </p>
+                  <p class="mb-1">
+                    <strong>Boarding Point:</strong>
+                    {{ ticketCard.boardingPoint }}
+                  </p>
+                  <p class="mb-0">
+                    <strong>Dropping Point:</strong>
+                    {{ ticketCard.droppingPoint }}
+                  </p>
+
+                  <td class="text-center">
+                    <button
+                      [routerLink]="['/create-ticket', ticketCard.id]"
+                      class="btn btn-info btn-sm"
+                    >
+                      Edit
+                    </button>
+
+                    <button
+                      class="btn btn-sm btn-danger"
+                      (click)="removeTicket(ticketCard.id)"
+                    >
+                      Delete
+                    </button>
+                  </td>
+                </div>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

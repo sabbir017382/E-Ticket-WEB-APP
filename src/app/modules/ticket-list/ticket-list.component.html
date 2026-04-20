@@ -1,0 +1,48 @@
+<!-- TABLE   -->
+<div class="table-responsive">
+  <table class="table table-bordered table-striped">
+    <thead class="thead-dark">
+      <tr>
+        <th>Name</th>
+        <th>Route</th>
+        <th>Date</th>
+        <th>Time</th>
+        <th>Bus</th>
+        <th>Seat</th>
+        <th>Mobile</th>
+        <th class="text-center">Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let t of ticketList">
+        <td>{{ t.fullName }}</td>
+        <td>{{ t.from }} → {{ t.to }}</td>
+        <td>{{ t.journeyDate }}</td>
+        <td>{{ t.departureTime }} → {{ t.arrivalTime }}</td>
+        <td>{{ t.busName }}</td>
+        <td>{{ t.seatNumber }}</td>
+        <td>{{ t.phone }}</td>
+
+        <td class="text-center">
+          <button
+            [routerLink]="['/create-ticket', t.id]"
+            class="btn btn-info btn-sm"
+          >
+            Edit
+          </button>
+
+          <button class="btn btn-sm btn-danger" (click)="removeTicket(t.id)">
+            Delete
+          </button>
+          <button
+            [routerLink]="['/ticket-card', t.id]"
+            class="btn btn-info btn-sm"
+          >
+            View
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

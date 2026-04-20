@@ -1,0 +1,197 @@
+<div class="container mt-5">
+  <!-- FORM CARD -->
+  <div class="card shadow-sm mb-4">
+    <div class="card-header bg-primary text-white">
+      <h4 class="mb-0">
+        {{ editMode ? "Update Ticket" : "Create Ticket" }}
+      </h4>
+    </div>
+
+    <div class="card-body">
+      <div class="form-row">
+        <!-- Passenger Info -->
+        <div class="col-md-4 mb-3">
+          <label>Full Name</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.fullName"
+            placeholder="Enter full name"
+          />
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <label>Phone</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.phone"
+            placeholder="Enter phone number"
+          />
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <label>Email</label>
+          <input
+            type="email"
+            class="form-control"
+            [(ngModel)]="currentTicket.email"
+            placeholder="Enter email"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Gender</label>
+          <select class="form-control" [(ngModel)]="currentTicket.gender">
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>NID / Passport</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.nid"
+          />
+        </div>
+
+        <!-- Trip Info -->
+        <div class="col-md-3 mb-3">
+          <label>From</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.from"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>To</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.to"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Journey Date</label>
+          <input
+            type="date"
+            class="form-control"
+            [(ngModel)]="currentTicket.journeyDate"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Return Date</label>
+          <input
+            type="date"
+            class="form-control"
+            [(ngModel)]="currentTicket.returnDate"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Bus Type</label>
+          <select class="form-control" [(ngModel)]="currentTicket.busType">
+            <option>AC</option>
+            <option>Non-AC</option>
+            <option>Sleeper</option>
+          </select>
+        </div>
+
+        <div class="col-md-2 mb-3">
+          <label>Seats</label>
+          <input
+            type="number"
+            class="form-control"
+            [(ngModel)]="currentTicket.seats"
+          />
+        </div>
+
+        <!-- Seat Info -->
+        <div class="col-md-3 mb-3">
+          <label>Seat Number</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.seatNumber"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Seat Type</label>
+          <select class="form-control" [(ngModel)]="currentTicket.seatType">
+            <option>Window</option>
+            <option>Middle</option>
+          </select>
+        </div>
+
+        <!-- Bus Info -->
+        <div class="col-md-3 mb-3">
+          <label>Bus Name</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.busName"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Departure Time</label>
+          <input
+            type="time"
+            class="form-control"
+            [(ngModel)]="currentTicket.departureTime"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Arrival Time</label>
+          <input
+            type="time"
+            class="form-control"
+            [(ngModel)]="currentTicket.arrivalTime"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Boarding Point</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.boardingPoint"
+          />
+        </div>
+
+        <div class="col-md-3 mb-3">
+          <label>Dropping Point</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="currentTicket.droppingPoint"
+          />
+        </div>
+
+        <!-- BUTTON -->
+        <div class="col-md-3 mb-3 d-flex align-items-end">
+          <button class="btn btn-success btn-block mr-2" (click)="onSubmit()">
+            {{ editMode ? "Update" : "Book Ticket" }}
+          </button>
+
+          <button
+            *ngIf="editMode"
+            class="btn btn-secondary btn-block"
+            (click)="resetForm()"
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
