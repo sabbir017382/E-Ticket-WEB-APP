@@ -12,10 +12,10 @@ export class CreateTicketComponent implements OnInit {
   currentId: any = null;
   currentTicket: Ticket = {
     fullName: '',
-    phone: '',
+    phone: 0,
     email: '',
     gender: '',
-    nid: '',
+    nid: 0,
     from: '',
     to: '',
     journeyDate: '',
@@ -70,19 +70,15 @@ export class CreateTicketComponent implements OnInit {
     });
   }
 
-  // removeTicket(id: any) {
-  //   this.service.deleteTicket(id).subscribe(() => this.fetchTickets());
-  // }
-
   resetForm() {
     this.editMode = false;
     this.currentId = null;
     this.currentTicket = {
       fullName: '',
-      phone: '',
+      phone: 0,
       email: '',
       gender: '',
-      nid: '',
+      nid: 0,
       from: '',
       to: '',
       journeyDate: '',

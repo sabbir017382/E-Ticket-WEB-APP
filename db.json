@@ -1,7 +1,7 @@
 {
   "tickets": [
     {
-      "fullName": "Sabbir",
+      "fullName": "Sabbir Hossain",
       "phone": "01322421574",
       "email": "sabbir@gmail.com",
       "gender": "Male",
@@ -14,7 +14,7 @@
       "seats": 1,
       "seatNumber": "A2",
       "seatType": "Window",
-      "busName": "Himaloy",
+      "busName": "Himaloya",
       "departureTime": "06:00",
       "arrivalTime": "12:10",
       "boardingPoint": "Dhanmondi",
@@ -37,7 +37,7 @@
       "seatType": "Middle",
       "busName": "Al-Baraka",
       "departureTime": "08:29",
-      "arrivalTime": "07:29",
+      "arrivalTime": "19:29",
       "boardingPoint": "Gazipur",
       "droppingPoint": "Chatkhil",
       "id": 2
@@ -58,10 +58,52 @@
       "seatType": "Window",
       "busName": "Lal Sobuj",
       "departureTime": "09:44",
-      "arrivalTime": "09:47",
+      "arrivalTime": "21:47",
       "boardingPoint": "Dhaka",
       "droppingPoint": "New York",
       "id": 3
+    },
+    {
+      "fullName": "jawad bhi ",
+      "phone": "0133545343",
+      "email": "jawad@gmail.com",
+      "gender": "Male",
+      "nid": "24625347637",
+      "from": "Bangladesh",
+      "to": "Canada",
+      "journeyDate": "2026-04-21",
+      "returnDate": "2032-09-21",
+      "busType": "Sleeper",
+      "seats": 10,
+      "seatNumber": "A1",
+      "seatType": "Window",
+      "busName": "Hanif",
+      "departureTime": "09:37",
+      "arrivalTime": "21:37",
+      "boardingPoint": "Abdullah Pur",
+      "droppingPoint": "Torranto",
+      "id": 4
+    },
+    {
+      "fullName": "tushar",
+      "phone": 133434352636,
+      "email": "tushar@gmail.com",
+      "gender": "Male",
+      "nid": 67834584383,
+      "from": "dhaka",
+      "to": "noakhali",
+      "journeyDate": "2026-04-22",
+      "returnDate": "2026-04-30",
+      "busType": "AC",
+      "seats": 2,
+      "seatNumber": "A5",
+      "seatType": "Window",
+      "busName": "himachol",
+      "departureTime": "10:18",
+      "arrivalTime": "12:19",
+      "boardingPoint": "dhanmondi",
+      "droppingPoint": "sonapur",
+      "id": 5
     }
   ]
 }

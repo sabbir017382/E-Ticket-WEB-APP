@@ -1,5 +1,21 @@
-<!-- TABLE   -->
 <div class="table-responsive">
+  <!-- Search -->
+  <div class="search-wrapper w-100">
+    <div class="input-group w-100">
+      <div class="input-group-prepend">
+        <span class="input-group-text">
+          <i class="fa fa-search"></i>
+        </span>
+      </div>
+
+      <input
+        type="text"
+        class="form-control"
+        [formControl]="searchControl"
+        placeholder=" 🔍︎ Search tickets by name or phone..."
+      />
+    </div>
+  </div>
   <table class="table table-bordered table-striped">
     <thead class="thead-dark">
       <tr>
@@ -15,7 +31,7 @@
     </thead>
 
     <tbody>
-      <tr *ngFor="let t of ticketList">
+      <tr *ngFor="let t of filteredTickets; and: t; of: ticketList">
         <td>{{ t.fullName }}</td>
         <td>{{ t.from }} → {{ t.to }}</td>
         <td>{{ t.journeyDate }}</td>

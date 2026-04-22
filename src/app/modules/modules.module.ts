@@ -3,15 +3,17 @@ import { CommonModule } from '@angular/common';
 import { CreateTicketComponent } from './create-ticket/create-ticket.component';
 import { TicketListComponent } from './ticket-list/ticket-list.component';
 import { TicketCardComponent } from './ticket-card/ticket-card.component';
-import { FormsModule } from '@angular/forms';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { RouterModule } from '@angular/router';
+import { NotFoundComponent } from './not-found/not-found.component';
 
 @NgModule({
   declarations: [
     CreateTicketComponent,
     TicketListComponent,
     TicketCardComponent,
+    NotFoundComponent,
   ],
-  imports: [CommonModule, FormsModule, RouterModule],
+  imports: [CommonModule, FormsModule, ReactiveFormsModule, RouterModule],
 })
 export class ModulesModule {}
